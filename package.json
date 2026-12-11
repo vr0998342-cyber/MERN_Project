@@ -1,0 +1,13 @@
+{
+  "name": "mern-project",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ArenaSlot Private Sports Club Management & Slot-Booking MERN Application",
+  "scripts": {
+    "build": "npm run build --prefix client",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "seed": "npm run seed --prefix server"
+  }
+}
